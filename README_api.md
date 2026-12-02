@@ -1,10 +1,10 @@
 <!-- PROJECT SHIELDS -->
-![Contributors](https://img.shields.io/github/contributors/userANNA123/deploy-ml-model?style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/userANNA123/deploy-ml-model?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/userANNA123/deploy-ml-model?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/userANNA123/deploy-ml-model?style=for-the-badge)
-![MIT License](https://img.shields.io/github/license/userANNA123/deploy-ml-model?style=for-the-badge)
-![CI/CD](https://img.shields.io/github/actions/workflow/status/userANNA123/deploy-ml-model/ci-cd.yml?label=CI%2FCD&style=for-the-badge)
+![Contributors](https://img.shields.io/github/contributors/anna-harba/deploy-ml-model?style=for-the-badge)
+![Forks](https://img.shields.io/github/forks/anna-harba/deploy-ml-model?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/anna-harba/deploy-ml-model?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/anna-harba/deploy-ml-model?style=for-the-badge)
+![MIT License](https://img.shields.io/github/license/anna-harba/deploy-ml-model?style=for-the-badge)
+![CI/CD](https://img.shields.io/github/actions/workflow/status/anna-harba/deploy-ml-model/ci-cd.yml?label=CI%2FCD&style=for-the-badge)
 
 <br/>
 
@@ -77,7 +77,7 @@ project/
 │── README.md
 
 ⚙️ Installation
-git clone https://github.com/userANNA123/deploy-ml-model.git
+git clone https://github.com/anna-harba/deploy-ml-model.git
 cd deploy-ml-model
 
 python -m venv .venv
